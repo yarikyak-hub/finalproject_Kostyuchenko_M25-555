@@ -1,205 +1,235 @@
-# core/usecases.py
-import json
-import os
-from datetime import datetime
-from typing import Dict, Tuple, Optional
-from models import User, Portfolio, Wallet
+# valutatrade_hub/core/usecases.py
+from typing import Tuple, Optional
 
-# Data file paths
-DATA_DIR = "data"
-USERS_FILE = os.path.join(DATA_DIR, "users.json")
-PORTFOLIOS_FILE = os.path.join(DATA_DIR, "portfolios.json")
-RATES_FILE = os.path.join(DATA_DIR, "rates.json")
+from ..infra.database import db
+from ..decorators import log_action
+from .models import User, Portfolio
+from .currencies import get_currency, CurrencyNotFoundError
+from .exceptions import InsufficientFundsError, ApiRequestError
+from ..parser_service.updater import RatesUpdater
+from ..parser_service.storage import RateStorage
 
-# Current session
+
+# Текущая сессия
 _current_user: Optional[User] = None
 
-# Initialize data directory
-os.makedirs(DATA_DIR, exist_ok=True)
 
-def _load_users() -> Dict[int, User]:
-    """Load users from JSON file"""
-    try:
-        with open(USERS_FILE, 'r') as f:
-            data = json.load(f)
-            users = {}
-            for user_data in data:
-                user = User(
-                    user_id=user_data['user_id'],
-                    username=user_data['username'],
-                    hashed_password=user_data['hashed_password'],
-                    salt=user_data['salt'],
-                    registration_date=datetime.fromisoformat(user_data['registration_date'])
-                )
-                users[user_data['user_id']] = user
-            return users
-    except FileNotFoundError:
-        return {}
-
-def _save_users(users: Dict[int, User]) -> None:
-    """Save users to JSON file"""
-    data = []
-    for user in users.values():
-        data.append({
-            'user_id': user.user_id,
-            'username': user.username,
-            'hashed_password': user.hashed_password,
-            'salt': user.salt,
-            'registration_date': user.registration_date.isoformat()
-        })
-    with open(USERS_FILE, 'w') as f:
-        json.dump(data, f, indent=2)
-
-def _load_portfolios() -> Dict[int, Portfolio]:
-    """Load portfolios from JSON file"""
-    try:
-        with open(PORTFOLIOS_FILE, 'r') as f:
-            data = json.load(f)
-            portfolios = {}
-            for user_id_str, wallets_data in data.items():
-                user_id = int(user_id_str)
-                portfolio = Portfolio(user_id)
-                for currency_code, balance in wallets_data.items():
-                    portfolio.add_currency(currency_code)
-                    portfolio.get_wallet(currency_code).balance = balance
-                portfolios[user_id] = portfolio
-            return portfolios
-    except FileNotFoundError:
-        return {}
-
-def _save_portfolios(portfolios: Dict[int, Portfolio]) -> None:
-    """Save portfolios to JSON file"""
-    data = {}
-    for user_id, portfolio in portfolios.items():
-        data[str(user_id)] = {
-            currency: wallet.balance 
-            for currency, wallet in portfolio.wallets.items()
-        }
-    with open(PORTFOLIOS_FILE, 'w') as f:
-        json.dump(data, f, indent=2)
-
-def _load_rates() -> Dict:
-    """Load exchange rates from JSON file"""
-    try:
-        with open(RATES_FILE, 'r') as f:
-            return json.load(f)
-    except FileNotFoundError:
-        # Default exchange rates
-        default_rates = {
-            "USD": 1.0,
-            "EUR": 0.85,
-            "GBP": 0.73,
-            "JPY": 110.0,
-            "BTC": 0.000025,
-            "ETH": 0.0004,
-            "last_updated": datetime.now().isoformat()
-        }
-        _save_rates(default_rates)
-        return default_rates
-
-def _save_rates(rates: Dict) -> None:
-    """Save exchange rates to JSON file"""
-    with open(RATES_FILE, 'w') as f:
-        json.dump(rates, f, indent=2)
-
+@log_action('REGISTER')
 def register_user(username: str, password: str) -> Tuple[bool, str]:
-    """Register a new user"""
-    users = _load_users()
+    """Регистрация нового пользователя"""
+    users = db.load_users()
     
-    # Check if username already exists
+    # Проверка уникальности username
     for user in users.values():
         if user.username == username:
-            return False, "Error: Username already exists"
+            return False, f"Имя пользователя '{username}' уже занято"
     
-    # Create new user
+    # Проверка пароля
+    if len(password) < 4:
+        return False, "Пароль должен быть не короче 4 символов"
+    
+    # Создание пользователя
     user_id = max(users.keys(), default=0) + 1
     new_user = User(user_id, username, password)
     
-    # Create portfolio for user
-    portfolios = _load_portfolios()
+    # Создание портфеля
+    portfolios = db.load_portfolios()
     portfolio = Portfolio(user_id)
-    portfolio.add_currency("USD")  # Default currency
     portfolios[user_id] = portfolio
     
-    # Save data
+    # Сохранение данных
     users[user_id] = new_user
-    _save_users(users)
-    _save_portfolios(portfolios)
+    db.save_users(users)
+    db.save_portfolios(portfolios)
     
-    return True, f"User {username} registered successfully"
+    return True, f"Пользователь '{username}' зарегистрирован (id={user_id}). Войдите: login --username {username} --password ****"
 
+
+@log_action('LOGIN')
 def login_user(username: str, password: str) -> Tuple[bool, str]:
-    """Login user"""
+    """Вход пользователя"""
     global _current_user
-    users = _load_users()
+    users = db.load_users()
     
     for user in users.values():
         if user.username == username and user.verify_password(password):
             _current_user = user
-            return True, f"Welcome {username}!"
+            return True, f"Добро пожаловать {username}!"
     
-    return False, "Error: Invalid username or password"
+    return False, "Ошибка: Неверное имя пользователя или пароль"
+
 
 def get_current_user() -> Optional[User]:
-    """Get current logged in user"""
+    """Получение текущего пользователя"""
     return _current_user
 
+
 def get_current_portfolio() -> Optional[Portfolio]:
-    """Get portfolio for current user"""
+    """Получение портфеля текущего пользователя"""
     if not _current_user:
         return None
-    
-    portfolios = _load_portfolios()
+    portfolios = db.load_portfolios()
     return portfolios.get(_current_user.user_id)
 
+
+@log_action('BUY', verbose=True)
 def buy_currency(currency_code: str, amount: float, price: float) -> Tuple[bool, str]:
-    """Buy currency"""
+    """Покупка валюты"""
     if not _current_user:
-        return False, "Error: Please login first"
+        return False, "Ошибка: Пожалуйста, войдите в систему"
     
-    portfolios = _load_portfolios()
+    # Валидация валюты
+    try:
+        get_currency(currency_code)  # Просто проверяем что валюта существует
+    except CurrencyNotFoundError:
+        return False, f"Неизвестная валюта '{currency_code}'"
+    
+    if amount <= 0:
+        return False, "Ошибка: Сумма должна быть положительной"
+    
+    portfolios = db.load_portfolios()
     portfolio = portfolios.get(_current_user.user_id)
     
     if not portfolio:
-        return False, "Error: No portfolio found"
+        return False, "Ошибка: Портфель не найден"
     
     try:
-        success = portfolio.buy_currency(currency_code, amount, price)
-        if success:
-            _save_portfolios(portfolios)
-            return True, f"Successfully bought {amount} {currency_code}"
-        else:
-            return False, "Error: Insufficient funds or invalid operation"
+        # Автоматическое создание кошелька если нужно
+        if currency_code not in portfolio.wallets:
+            portfolio.add_currency(currency_code)
+        
+        wallet = portfolio.get_wallet(currency_code)
+        wallet.deposit(amount)
+        
+        # Сохранение изменений
+        db.save_portfolios(portfolios)
+        
+        return True, f"Куплено {amount:.4f} {currency_code}"
+        
     except Exception as e:
-        return False, f"Error: {str(e)}"
+        return False, f"Ошибка при покупке: {str(e)}"
 
+
+@log_action('SELL', verbose=True)
 def sell_currency(currency_code: str, amount: float, price: float) -> Tuple[bool, str]:
-    """Sell currency"""
+    """Продажа валюты"""
     if not _current_user:
-        return False, "Error: Please login first"
+        return False, "Ошибка: Пожалуйста, войдите в систему"
     
-    portfolios = _load_portfolios()
+    # Валидация валюты
+    try:
+        get_currency(currency_code)  # Просто проверяем что валюта существует
+    except CurrencyNotFoundError:
+        return False, f"Неизвестная валюта '{currency_code}'"
+    
+    if amount <= 0:
+        return False, "Ошибка: Сумма должна быть положительной"
+    
+    portfolios = db.load_portfolios()
     portfolio = portfolios.get(_current_user.user_id)
     
     if not portfolio:
-        return False, "Error: No portfolio found"
+        return False, "Ошибка: Портфель не найден"
     
     try:
-        success = portfolio.sell_currency(currency_code, amount, price)
-        if success:
-            _save_portfolios(portfolios)
-            return True, f"Successfully sold {amount} {currency_code}"
-        else:
-            return False, "Error: Insufficient funds or invalid operation"
+        wallet = portfolio.get_wallet(currency_code)
+        wallet.withdraw(amount)
+        
+        # Сохранение изменений
+        db.save_portfolios(portfolios)
+        
+        return True, f"Продано {amount:.4f} {currency_code}"
+        
+    except InsufficientFundsError as e:
+        return False, str(e)
     except Exception as e:
-        return False, f"Error: {str(e)}"
+        return False, f"Ошибка при продаже: {str(e)}"
 
-def get_exchange_rate(currency_code: str = None) -> Optional[float]:
-    """Get exchange rate for currency"""
-    rates = _load_rates()
+
+def get_exchange_rate(from_currency: str, to_currency: str = 'USD') -> Optional[float]:
+    """Получение курса валюты с автоматическим обновлением при устаревании"""
+    try:
+        # Валидация кодов валют
+        get_currency(from_currency)
+        get_currency(to_currency)
+    except CurrencyNotFoundError as e:
+        raise e
     
-    if currency_code is None:
-        return {k: v for k, v in rates.items() if k != 'last_updated'}
+    storage = RateStorage()
     
-    currency_code = currency_code.upper()
-    return rates.get(currency_code)
+    # Проверяем валидность кэша
+    if not storage.is_cache_valid():
+        try:
+            updater = RatesUpdater()
+            updater.run_update()
+        except ApiRequestError as e:
+            # Логируем ошибку, но продолжаем со старыми данными
+            print(f"Warning: Failed to update rates: {e}")
+        except Exception as e:
+            print(f"Warning: Error during rate update: {e}")
+    
+    # Загружаем текущие курсы
+    current_rates = storage.load_current_rates()
+    pairs = current_rates.get('pairs', {})
+    
+    # Ищем прямую пару
+    direct_pair = f"{from_currency}_{to_currency}"
+    if direct_pair in pairs:
+        return pairs[direct_pair]['rate']
+    
+    # Ищем обратную пару
+    reverse_pair = f"{to_currency}_{from_currency}"
+    if reverse_pair in pairs:
+        return 1 / pairs[reverse_pair]['rate']
+    
+    # Пытаемся найти через базовую валюту USD
+    if from_currency != 'USD' and to_currency != 'USD':
+        from_usd_pair = f"{from_currency}_USD"
+        to_usd_pair = f"{to_currency}_USD"
+        
+        if from_usd_pair in pairs and to_usd_pair in pairs:
+            from_rate = pairs[from_usd_pair]['rate']
+            to_rate = pairs[to_usd_pair]['rate']
+            return from_rate / to_rate
+    
+    return None
+
+
+def _update_exchange_rates() -> dict:
+    """Обновление курсов валют через Parser Service"""
+    try:
+        updater = RatesUpdater()
+        result = updater.run_update()
+        
+        if result['success']:
+            # Загружаем обновленные курсы
+            storage = RateStorage()
+            rates = storage.load_current_rates()
+            return rates
+        else:
+            raise ApiRequestError(result['message'])
+            
+    except Exception as e:
+        raise ApiRequestError(f"Ошибка при обновлении курсов: {str(e)}")
+
+
+def update_rates_manual(source: str = None) -> Tuple[bool, str]:
+    """Ручное обновление курсов валют"""
+    try:
+        updater = RatesUpdater()
+        result = updater.run_update(source)
+        return result['success'], result['message']
+    except Exception as e:
+        return False, f"Ошибка при обновлении курсов: {str(e)}"
+
+
+def get_rates_status() -> dict:
+    """Получение статуса курсов валют"""
+    updater = RatesUpdater()
+    return updater.get_update_status()
+
+
+def get_available_currencies() -> dict:
+    """Получение списка доступных валют"""
+    from .currencies import get_available_currencies as get_currencies
+    return get_currencies()

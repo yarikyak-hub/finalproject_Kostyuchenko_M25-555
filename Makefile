@@ -1,17 +1,42 @@
-install:
-    poetry install
+# Makefile
 
 project:
-    poetry run project
+	poetry run project
 
 build:
-    poetry build
+	poetry build
 
 publish:
-    poetry publish --dry-run
+	poetry publish
 
 package-install:
-    python3 -m pip install dist/*.whl
+	pip install dist/*.whl
+
+.PHONY: install test run lint clean
+
+install:
+	poetry install
+
+test:
+	poetry run pytest
+
+run:
+	poetry run python main.py $(filter-out $@,$(MAKECMDGOALS))
 
 lint:
-    poetry run ruff check .
+	poetry run ruff check .
+
+fix:
+	poetry run ruff check --fix .
+
+format:
+	poetry run ruff format .
+
+clean:
+	rm -rf __pycache__
+	rm -rf .pytest_cache
+	rm -rf *.log
+	rm -rf .ruff_cache
+
+%:
+	@:
