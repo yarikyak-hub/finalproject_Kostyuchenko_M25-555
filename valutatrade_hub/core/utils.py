@@ -1,6 +1,7 @@
 import re
 from typing import Union
 
+
 def validate_currency_code(code: str) -> bool:
     """Валидация кода валюты"""
     if not isinstance(code, str):

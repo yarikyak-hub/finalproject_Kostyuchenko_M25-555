@@ -1,13 +1,16 @@
 import os
-from dataclasses import dataclass
-from typing import Dict, Tuple
+from dataclasses import dataclass, field
+from typing import Dict, Optional, Tuple
+
 
 @dataclass
 class ParserConfig:
     """Конфигурация Parser Service"""
     
-    # API Keys (загружается из переменных окружения)
-    EXCHANGERATE_API_KEY: str = os.getenv("EXCHANGERATE_API_KEY")
+    # API Keys (загружаются из переменных окружения)
+    EXCHANGERATE_API_KEY: str = field(
+        default_factory=lambda: os.getenv("EXCHANGERATE_API_KEY", "your_exchangerate_api_key_here")
+    )
     
     # API Endpoints
     COINGECKO_URL: str = "https://api.coingecko.com/api/v3/simple/price"
@@ -19,7 +22,7 @@ class ParserConfig:
     CRYPTO_CURRENCIES: Tuple[str, ...] = ("BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE")
     
     # Соответствие кодов и ID для CoinGecko
-    CRYPTO_ID_MAP: Dict[str, str] = None
+    CRYPTO_ID_MAP: Optional[Dict[str, str]] = None
     
     # Параметры запросов
     REQUEST_TIMEOUT: int = 10
@@ -46,12 +49,12 @@ class ParserConfig:
                 "DOGE": "dogecoin"
             }
     
-    def get_exchangerate_url(self, base_currency: str = None) -> str:
+    def get_exchangerate_url(self, base_currency: Optional[str] = None) -> str:
         """Генерирует URL для ExchangeRate-API"""
         base = base_currency or self.BASE_CURRENCY
         return f"{self.EXCHANGERATE_API_URL}/{self.EXCHANGERATE_API_KEY}/latest/{base}"
     
-    def get_coingecko_url(self, crypto_ids: list = None, vs_currencies: str = "usd") -> str:
+    def get_coingecko_url(self, crypto_ids: Optional[list] = None, vs_currencies: str = "usd") -> str:
         """Генерирует URL для CoinGecko API"""
         if crypto_ids is None:
             crypto_ids = list(self.CRYPTO_ID_MAP.values())

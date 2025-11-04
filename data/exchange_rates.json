@@ -1,0 +1,2344 @@
+{
+  "history": [
+    {
+      "id": "BTC_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106910,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3628.52,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.52,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.97,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559464,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-24-52.335588Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168882,
+      "timestamp": "2025-11-03T19:24:52.335588Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106927,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3627.84,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.36,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.95,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559285,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-26-35.275042Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168781,
+      "timestamp": "2025-11-03T19:26:35.275042Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106974,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3628.53,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.39,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 997.24,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559166,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-27-39.156723Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168778,
+      "timestamp": "2025-11-03T19:27:39.156723Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106974,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3628.53,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.39,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 997.24,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559166,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-27-54.881238Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168778,
+      "timestamp": "2025-11-03T19:27:54.881238Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106974,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3628.53,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.39,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 997.24,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559166,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-28-12.376153Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168778,
+      "timestamp": "2025-11-03T19:28:12.376153Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106974,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3628.53,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.39,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 997.24,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.559166,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-28-12.708178Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168778,
+      "timestamp": "2025-11-03T19:28:12.708178Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106919,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3624.77,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.33,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.24,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.558151,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-29-04.564617Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168672,
+      "timestamp": "2025-11-03T19:29:04.564617Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106919,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3624.77,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.33,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.24,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.558151,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-29-13.653760Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168672,
+      "timestamp": "2025-11-03T19:29:13.653760Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106919,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3624.77,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.33,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.24,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.558151,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-29-14.143780Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168672,
+      "timestamp": "2025-11-03T19:29:14.143780Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106900,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3623.93,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 167.31,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 996.26,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.34,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.557932,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T19-30-14.484147Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.168642,
+      "timestamp": "2025-11-03T19:30:14.484147Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106940,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3598.01,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 165.9,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 993.98,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.31,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.551697,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T21-53-46.138595Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.167283,
+      "timestamp": "2025-11-03T21:53:46.138595Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BTC_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "BTC",
+      "to_currency": "USD",
+      "rate": 106940,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ETH_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "ETH",
+      "to_currency": "USD",
+      "rate": 3598.01,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "SOL_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "SOL",
+      "to_currency": "USD",
+      "rate": 165.9,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "BNB_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "BNB",
+      "to_currency": "USD",
+      "rate": 993.98,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "XRP_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "XRP",
+      "to_currency": "USD",
+      "rate": 2.31,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "ADA_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "ADA",
+      "to_currency": "USD",
+      "rate": 0.551697,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "DOGE_USD_2025-11-03T21-53-46.616218Z",
+      "from_currency": "DOGE",
+      "to_currency": "USD",
+      "rate": 0.167283,
+      "timestamp": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "AUD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "AUD",
+      "to_currency": "USD",
+      "rate": 0.6544930950978467,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CAD_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CAD",
+      "to_currency": "USD",
+      "rate": 0.713623064297438,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CHF_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CHF",
+      "to_currency": "USD",
+      "rate": 1.2428535918468804,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "CNY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "CNY",
+      "to_currency": "USD",
+      "rate": 0.1403607270685662,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "EUR_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "EUR",
+      "to_currency": "USD",
+      "rate": 1.1534025374855825,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "GBP_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "GBP",
+      "to_currency": "USD",
+      "rate": 1.3133701076963489,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "JPY_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "JPY",
+      "to_currency": "USD",
+      "rate": 0.006487145720754325,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    },
+    {
+      "id": "RUB_USD_Mon, 03 Nov 2025 00-00-02 -0000",
+      "from_currency": "RUB",
+      "to_currency": "USD",
+      "rate": 0.012369364053885898,
+      "timestamp": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API",
+      "meta": {
+        "request_ms": 0,
+        "status_code": 200,
+        "etag": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 106940,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 3598.01,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 165.9,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "BNB_USD": {
+      "rate": 993.98,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "XRP_USD": {
+      "rate": 2.31,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "ADA_USD": {
+      "rate": 0.551697,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "DOGE_USD": {
+      "rate": 0.167283,
+      "updated_at": "2025-11-03T21:53:46.616218Z",
+      "source": "CoinGecko"
+    },
+    "AUD_USD": {
+      "rate": 0.6544930950978467,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "CAD_USD": {
+      "rate": 0.713623064297438,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "CHF_USD": {
+      "rate": 1.2428535918468804,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "CNY_USD": {
+      "rate": 0.1403607270685662,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "EUR_USD": {
+      "rate": 1.1534025374855825,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "GBP_USD": {
+      "rate": 1.3133701076963489,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "JPY_USD": {
+      "rate": 0.006487145720754325,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    },
+    "RUB_USD": {
+      "rate": 0.012369364053885898,
+      "updated_at": "Mon, 03 Nov 2025 00:00:02 +0000",
+      "source": "ExchangeRate-API"
+    }
+  },
+  "last_refresh": "2025-11-03T21:53:46.848180Z"
+}

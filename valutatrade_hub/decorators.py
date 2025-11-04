@@ -3,10 +3,11 @@ import logging
 from datetime import datetime
 from typing import Any, Callable
 
+
 # Настройка логирования
 def setup_logging():
     """Настройка системы логирования"""
-    from core.settings import settings
+    from .infra.settings import settings
     
     logger = logging.getLogger('valutatrade')
     logger.setLevel(getattr(logging, settings.get('log_level', 'INFO')))

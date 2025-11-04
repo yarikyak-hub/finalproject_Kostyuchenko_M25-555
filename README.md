@@ -14,7 +14,7 @@ ValutaTrade Hub - это комплексная платформа, котора
 их кошельками, историей транзакций и взаимодействует с сервисом парсинга для получения актуальных курсов.
 
 ## Структура проекта
-finalproject_<фамилия>_<группа>/
+finalproject_Kostyuchenko_M25-555/
 ├── data/
 │ ├── users.json # Данные пользователей
 │ ├── portfolios.json # Портфели и кошельки
@@ -66,3 +66,4 @@ make install
 poetry install
 
 ## Демонстрация работы
+https://asciinema.org/a/ZITaEiA1BE7m0Sp4A193dnLAY

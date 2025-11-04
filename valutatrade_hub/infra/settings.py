@@ -2,6 +2,7 @@ import json
 import os
 from typing import Any
 
+
 class SettingsLoader:
     """Singleton для загрузки конфигурации"""
     
@@ -9,7 +10,7 @@ class SettingsLoader:
     
     def __new__(cls):
         if cls._instance is None:
-            cls._instance = super(SettingsLoader, cls).__new__(cls)
+            cls._instance = super().__new__(cls)
             cls._instance._initialized = False
         return cls._instance
     
@@ -24,7 +25,7 @@ class SettingsLoader:
         # Конфигурация по умолчанию
         default_config = {
             "data_dir": "data",
-            "rates_ttl_seconds": 300,  # 5 минут
+            "rates_ttl_seconds": 300,
             "default_base_currency": "USD",
             "log_level": "INFO",
             "log_file": "logs/actions.log",
@@ -34,7 +35,7 @@ class SettingsLoader:
         
         # Пытаемся загрузить из config.json
         try:
-            with open("config.json", "r") as f:
+            with open("config.json") as f:
                 user_config = json.load(f)
                 default_config.update(user_config)
         except FileNotFoundError:
@@ -53,6 +54,7 @@ class SettingsLoader:
     def reload(self):
         """Перезагружает конфигурацию"""
         self._load_config()
+
 
 # Глобальный экземпляр настроек
 settings = SettingsLoader()

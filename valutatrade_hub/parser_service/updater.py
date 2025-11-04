@@ -1,8 +1,10 @@
 from datetime import datetime
-from typing import Dict, Any
+from typing import Any, Dict, Optional
+
 from .api_clients import CoinGeckoClient, ExchangeRateApiClient
-from .storage import RateStorage
 from .config import config
+from .storage import RateStorage
+
 
 class RatesUpdater:
     """Координирует процесс обновления курсов валют"""
@@ -16,7 +18,7 @@ class RatesUpdater:
             'exchangerate': self.exchangerate_client
         }
     
-    def run_update(self, source_filter: str = None) -> Dict[str, Any]:
+    def run_update(self, source_filter: Optional[str] = None) -> Dict[str, Any]:
         """Запускает обновление курсов"""
         print("Starting rates update...")
         

@@ -40,3 +40,15 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Project specific
+data/session.json
+*.cast
+demo_script.sh
+
+# Python cache directories
+valutatrade_hub/__pycache__/
+valutatrade_hub/cli/__pycache__/
+valutatrade_hub/core/__pycache__/
+valutatrade_hub/infra/__pycache__/
+valutatrade_hub/parser_service/__pycache__/

@@ -2,7 +2,9 @@ import hashlib
 import secrets
 from datetime import datetime
 from typing import Dict
+
 from ..core.exceptions import InsufficientFundsError
+
 
 class User:
     def __init__(self, user_id: int, username: str, password: str):
@@ -88,8 +90,9 @@ class Portfolio:
     def __init__(self, user_id: int):
         self._user_id = user_id
         self._wallets: Dict[str, Wallet] = {}
-        # Создаем USD кошелек по умолчанию
-        self.add_currency('USD')
+        # Создаем USD кошелек по умолчанию, но не добавляем если уже есть
+        if 'USD' not in self._wallets:
+            self._wallets['USD'] = Wallet('USD')
     
     @property
     def user_id(self) -> int:
@@ -102,7 +105,8 @@ class Portfolio:
     def add_currency(self, currency_code: str) -> None:
         currency_code = currency_code.upper()
         if currency_code in self._wallets:
-            raise ValueError(f"Кошелёк с валютой {currency_code} уже существует")
+            # Если кошелек уже существует, просто игнорируем
+            return
         self._wallets[currency_code] = Wallet(currency_code)
     
     def get_wallet(self, currency_code: str) -> Wallet:

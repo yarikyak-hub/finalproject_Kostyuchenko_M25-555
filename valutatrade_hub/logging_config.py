@@ -1,14 +1,16 @@
 import logging
 import logging.handlers
 import os
-from .infra.settings import settings
+
+from ..infra.settings import settings
+
 
 def setup_logging():
     """Настройка системы логирования"""
     logger = logging.getLogger('valutatrade')
     
     if logger.handlers:
-        return  # Уже настроен
+        return
     
     logger.setLevel(getattr(logging, settings.get('log_level', 'INFO')))
     

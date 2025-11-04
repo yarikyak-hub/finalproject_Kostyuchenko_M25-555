@@ -1,10 +1,11 @@
-# valutatrade_hub/parser_service/storage.py
 import json
 import os
 import tempfile
 from datetime import datetime
-from typing import Dict, Any
+from typing import Any, Dict
+
 from .config import config
+
 
 class RateStorage:
     """Класс для работы с хранилищем курсов валют"""
@@ -79,7 +80,7 @@ class RateStorage:
                 "timestamp": timestamp,
                 "source": source_data['source'],
                 "meta": {
-                    "request_ms": 0,  # Можно добавить реальное время запроса
+                    "request_ms": 0, #Условное время запроса
                     "status_code": 200,
                     "etag": ""
                 }
@@ -97,7 +98,7 @@ class RateStorage:
     def load_current_rates(self) -> Dict[str, Any]:
         """Загружает текущие курсы из rates.json"""
         try:
-            with open(self.rates_file, 'r', encoding='utf-8') as f:
+            with open(self.rates_file) as f:
                 return json.load(f)
         except (FileNotFoundError, json.JSONDecodeError):
             return {"pairs": {}, "last_refresh": None}
@@ -105,7 +106,7 @@ class RateStorage:
     def load_historical_data(self) -> Dict[str, Any]:
         """Загружает исторические данные из exchange_rates.json"""
         try:
-            with open(self.history_file, 'r', encoding='utf-8') as f:
+            with open(self.history_file,) as f:
                 return json.load(f)
         except (FileNotFoundError, json.JSONDecodeError):
             return {"history": []}
